@@ -1,0 +1,430 @@
+/* Dashboard Container */
+.dashboardContainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: #0d121d;
+  color: #94a3b8;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  margin-bottom: 32px;
+}
+
+.brand h1 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.brand span {
+  font-size: 12px;
+  color: #64748b;
+  display: block;
+}
+
+.navList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.navItem:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.navItemActive {
+  background-color: #4f46e5;
+  color: #ffffff !important;
+}
+
+.sidebarDivider {
+  height: 1px;
+  background-color: #1e293b;
+  margin: 16px 0;
+}
+
+/* Main Layout */
+.mainWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* Header */
+.topHeader {
+  height: 70px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+}
+
+.welcomeText {
+  font-size: 15px;
+  color: #475569;
+}
+
+.userName {
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profileBadge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileInfo p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profileInfo span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Content Layout */
+.dashboardBody {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  padding: 28px 32px;
+  gap: 24px;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Page Title & Actions */
+.titleBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.titleBar h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.titleBar p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 4px 0 0 0;
+}
+
+.actionGroup {
+  display: flex;
+  gap: 12px;
+}
+
+.datePickerBtn, .quickActionBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.datePickerBtn {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+}
+
+.quickActionBtn {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+}
+
+/* Metric Cards Grid */
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.metricCard {
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.iconBox {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.purpleIcon { background-color: #f3e8ff; color: #7e22ce; }
+.greenIcon { background-color: #dcfce7; color: #15803d; }
+.orangeIcon { background-color: #ffedd5; color: #c2410c; }
+.blueIcon { background-color: #e0f2fe; color: #0369a1; }
+
+.metricInfo span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.metricInfo h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 2px 0;
+}
+
+.growthTag {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.growthTag.positive { color: #16a34a; }
+.growthTag.warning { color: #dc2626; }
+
+/* Dashboard Cards Grid (2 Columns) */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #f1f5f9;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.cardHeader h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.viewAllLink {
+  font-size: 12px;
+  color: #4f46e5;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Lists and Items */
+.paymentList, .testList, .announcementList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.paymentItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.studentMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.studentAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #e2e8f0;
+}
+
+.statusBadge {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background-color: #dcfce7;
+  color: #166534;
+  font-weight: 600;
+}
+
+.testItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.testDateBadge {
+  width: 44px;
+  height: 48px;
+  background-color: #e0e7ff;
+  color: #3730a3;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.testDateBadge span {
+  font-size: 15px;
+}
+
+/* AI Assistant Widget */
+.aiWidget {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  height: 380px;
+  overflow: hidden;
+}
+
+.aiHeader {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.aiTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.betaBadge {
+  background-color: #6366f1;
+  color: #ffffff;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.chatMessages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chatBubble {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.userBubble {
+  background-color: #4f46e5;
+  color: #ffffff;
+  align-self: flex-end;
+}
+
+.botBubble {
+  background-color: #f1f5f9;
+  color: #334155;
+  align-self: flex-start;
+}
+
+.chatInputBox {
+  padding: 12px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chatInputBox input {
+  flex: 1;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12px;
+  outline: none;
+}
